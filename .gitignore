@@ -1,0 +1,4 @@
+/__pycache__/*
+/.rasa/*
+/.venv/*
+/rasa-react/node_modules/*

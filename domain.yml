@@ -1,0 +1,59 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye  
+  - bot_name
+  - capabilities
+  - store_lead
+  - fetch_lead
+
+
+entities:
+  - name
+  - email
+  - phone
+  - text
+
+slots:
+  name:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: name
+  email:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: email
+  phone:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: phone
+  text:
+    type: text
+    mappings:
+    - type: from_entity
+      entity: text
+
+actions:
+  - action_hello_world
+  - action_goodbye
+  - action_bot_name
+  - action_capabilities
+  - action_store_lead
+  - action_fetch_lead
+  - action_default_fallback
+
+
+responses:
+  utter_default:
+    - text: "Sorry, I didn't understand that. Can you please rephrase?"
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+

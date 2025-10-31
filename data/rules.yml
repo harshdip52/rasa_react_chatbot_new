@@ -1,0 +1,33 @@
+version: "3.1"
+
+rules:
+
+- rule: greeting rule
+  steps:
+  - intent: greet
+  - action: action_hello_world
+
+- rule: bot_name rule
+  steps:
+  - intent: bot_name
+  - action: action_bot_name
+
+- rule: goodbye rule
+  steps:
+  - intent: goodbye
+  - action: action_goodbye
+
+- rule: capabilitie rule
+  steps:
+  - intent: capabilities
+  - action: action_capabilities
+
+- rule: Store new lead
+  steps:
+  - intent: store_lead
+  - action: action_store_lead
+
+- rule: Fetch all leads
+  steps:
+  - intent: fetch_lead
+  - action: action_fetch_lead 
